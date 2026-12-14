@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-13T06:16:31.660Z",
+  "generated": "2026-12-14T06:24:35.391Z",
   "totals": {
-    "totalBusQuays": 42592,
-    "inaccessibleBusQuays": 28129,
+    "totalBusQuays": 42564,
+    "inaccessibleBusQuays": 28109,
     "inaccessiblePct": 66,
-    "wheelchairInaccessible": 20250,
+    "wheelchairInaccessible": 20233,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26484,
+    "visuallyInaccessible": 26467,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -306,12 +306,12 @@
       "code": "G0344",
       "name": "Gemeente Utrecht",
       "type": "gemeente",
-      "total": 602,
-      "inaccessible": 213,
+      "total": 595,
+      "inaccessible": 210,
       "pct": 35,
-      "wheelchair": 156,
-      "visual": 179,
-      "noShelter": 103
+      "wheelchair": 153,
+      "visual": 177,
+      "noShelter": 102
     },
     {
       "code": "G0014",
@@ -608,11 +608,11 @@
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37350,
-      "inaccessible": 24218,
+      "total": 37322,
+      "inaccessible": 24198,
       "pct": 65,
-      "wheelchair": 17345,
-      "visual": 22776
+      "wheelchair": 17328,
+      "visual": 22759
     },
     {
       "type": "provincie",
