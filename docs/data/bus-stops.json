@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-14T06:24:35.379Z",
+  "generated": "2026-12-15T06:18:36.217Z",
   "totals": {
-    "totalBusQuays": 42564,
-    "inaccessibleBusQuays": 28109,
+    "totalBusQuays": 42561,
+    "inaccessibleBusQuays": 28178,
     "authorities": 383
   },
   "authorities": {
@@ -3255,30 +3255,30 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:73251791",
-          "name": "Max Havelaardreef",
-          "town": "Oosterhout",
-          "street": "Max Havelaardreef",
-          "lat": 51.654914,
-          "lon": 4.84094,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 355,
-          "mutationDate": null,
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:73251792",
           "name": "Max Havelaardreef",
           "town": "Oosterhout",
           "street": "Het Goorke",
-          "lat": 51.654471,
-          "lon": 4.84018,
+          "lat": 51.654439,
+          "lon": 4.83949,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 256,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73251791",
+          "name": "Max Havelaardreef",
+          "town": "Oosterhout",
+          "street": "Max Havelaardreef",
+          "lat": 51.655259,
+          "lon": 4.84089,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 355,
           "mutationDate": null,
           "concessionProvider": "PNB"
         },
@@ -43956,8 +43956,8 @@
       "email": "gemeente@s-hertogenbosch.nl",
       "website": "http://www.s-hertogenbosch.nl",
       "phone": "(073) 615 51 55",
-      "totalBusQuays": 351,
-      "inaccessibleCount": 152,
+      "totalBusQuays": 349,
+      "inaccessibleCount": 172,
       "stops": [
         {
           "code": "NL:Q:63000300",
@@ -44034,8 +44034,8 @@
           "name": "Boschmeerplein",
           "town": "'s-Hertogenbosch",
           "street": "Oude Vlijmenseweg",
-          "lat": 51.690043,
-          "lon": 5.277362,
+          "lat": 51.689539,
+          "lon": 5.27651,
           "shelter": true,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
@@ -44110,20 +44110,6 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 54,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "PNB"
-        },
-        {
-          "code": "NL:Q:63005350",
-          "name": "Burg. Loeffplein",
-          "town": "'s-Hertogenbosch",
-          "street": "Burgemeester Loeffplein",
-          "lat": 51.691188,
-          "lon": 5.303609,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": true,
-          "compassDirection": 290,
           "mutationDate": "2020-02-19",
           "concessionProvider": "PNB"
         },
@@ -44254,6 +44240,34 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:63005360",
+          "name": "Doctor Poelsstraat",
+          "town": "'s-Hertogenbosch",
+          "street": "Dr. Poelsstraat",
+          "lat": 51.695185,
+          "lon": 5.328392,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 160,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63005370",
+          "name": "Doctor Poelsstraat",
+          "town": "'s-Hertogenbosch",
+          "street": "Dr. Poelsstraat",
+          "lat": 51.695158,
+          "lon": 5.32858,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 340,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:63005630",
           "name": "Dommelstraat",
           "town": "'s-Hertogenbosch",
@@ -44363,6 +44377,34 @@
           "visuallyAccessible": false,
           "compassDirection": 58,
           "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63005915",
+          "name": "Geert Grootestraat",
+          "town": "'s-Hertogenbosch",
+          "street": "Zuiderparkweg",
+          "lat": 51.682894,
+          "lon": 5.321554,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 85,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63005910",
+          "name": "Geert Grootestraat",
+          "town": "'s-Hertogenbosch",
+          "street": "Zuiderparkweg",
+          "lat": 51.683038,
+          "lon": 5.321438,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 265,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -44846,8 +44888,8 @@
           "name": "Onderwijsboulevard",
           "town": "'s-Hertogenbosch",
           "street": "Onderwijsboulevard",
-          "lat": 51.686959,
-          "lon": 5.286798,
+          "lat": 51.686984,
+          "lon": 5.286755,
           "shelter": true,
           "wheelchairAccessible": false,
           "visuallyAccessible": true,
@@ -44884,20 +44926,6 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:63005340",
-          "name": "Orthenstraat",
-          "town": "'s-Hertogenbosch",
-          "street": "Orthenstraat",
-          "lat": 51.691378,
-          "lon": 5.301093,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 174,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:63000520",
           "name": "Oude Vlijmenseweg",
           "town": "'s-Hertogenbosch",
@@ -44908,6 +44936,20 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 56,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63000003",
+          "name": "P+R terrein station",
+          "town": "'s-Hertogenbosch",
+          "street": "Zandzuigerstraat",
+          "lat": 51.701073,
+          "lon": 5.318262,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 350,
           "mutationDate": null,
           "concessionProvider": "PNB"
         },
@@ -44993,6 +45035,34 @@
           "visuallyAccessible": false,
           "compassDirection": 53,
           "mutationDate": "2019-03-14",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63005600",
+          "name": "Rivierenplein",
+          "town": "'s-Hertogenbosch",
+          "street": "Rijnstraat",
+          "lat": 51.690583,
+          "lon": 5.329468,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 89,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63005620",
+          "name": "Rivierenplein",
+          "town": "'s-Hertogenbosch",
+          "street": "Rijnstraat",
+          "lat": 51.690673,
+          "lon": 5.329454,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 269,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -45304,6 +45374,48 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:63015175",
+          "name": "Troelstradreef",
+          "town": "'s-Hertogenbosch",
+          "street": "Maaspoortweg",
+          "lat": 51.725942,
+          "lon": 5.297972,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 73,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63000640",
+          "name": "Verkadefabriek",
+          "town": "'s-Hertogenbosch",
+          "street": "Boschdijkstraat",
+          "lat": 51.695291,
+          "lon": 5.297584,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 133,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63000630",
+          "name": "Verkadefabriek",
+          "town": "'s-Hertogenbosch",
+          "street": "Boschdijkstraat",
+          "lat": 51.695363,
+          "lon": 5.2977,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 313,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:63007150",
           "name": "Vierde Reit",
           "town": "'s-Hertogenbosch",
@@ -45472,6 +45584,20 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:63005740",
+          "name": "Zuiderparkweg",
+          "town": "'s-Hertogenbosch",
+          "street": "Zuiderparkweg",
+          "lat": 51.683049,
+          "lon": 5.325314,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 267,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:63015160",
           "name": "Zwartbroekweg",
           "town": "'s-Hertogenbosch",
@@ -45514,6 +45640,20 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:63147715",
+          "name": "Berenklauw",
+          "town": "Empel",
+          "street": "Fluitenkruid",
+          "lat": 51.734485,
+          "lon": 5.332626,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 53,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:63147640",
           "name": "Fluitenkruid",
           "town": "Empel",
@@ -45525,6 +45665,34 @@
           "visuallyAccessible": false,
           "compassDirection": 60,
           "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63148040",
+          "name": "Fluitenkruid",
+          "town": "Empel",
+          "street": "Fluitenkruid",
+          "lat": 51.733099,
+          "lon": 5.329964,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 226,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63147805",
+          "name": "Klaverstraat",
+          "town": "Empel",
+          "street": "Burgemeesters Godschalxstraat",
+          "lat": 51.72888,
+          "lon": 5.323485,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 221,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -46018,6 +46186,34 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:63145920",
+          "name": "Empelseweg",
+          "town": "Rosmalen",
+          "street": "Empelseweg",
+          "lat": 51.711122,
+          "lon": 5.352477,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 168,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63145910",
+          "name": "Empelseweg",
+          "town": "Rosmalen",
+          "street": "Empelseweg",
+          "lat": 51.71114,
+          "lon": 5.352592,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 348,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:63145660",
           "name": "Groote Vlietlaan",
           "town": "Rosmalen",
@@ -46028,6 +46224,62 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 4,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63145680",
+          "name": "Hovenpad",
+          "town": "Rosmalen",
+          "street": "Vlietdijk",
+          "lat": 51.73052,
+          "lon": 5.356196,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 155,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63145690",
+          "name": "Hovenpad",
+          "town": "Rosmalen",
+          "street": "Vlietdijk",
+          "lat": 51.730574,
+          "lon": 5.356356,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 335,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63145830",
+          "name": "Rietpad",
+          "town": "Rosmalen",
+          "street": "Laaghemaal",
+          "lat": 51.723679,
+          "lon": 5.354131,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 71,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63145840",
+          "name": "Rietpad",
+          "town": "Rosmalen",
+          "street": "Laaghemaal",
+          "lat": 51.723688,
+          "lon": 5.353176,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 251,
           "mutationDate": null,
           "concessionProvider": "PNB"
         },
@@ -46057,6 +46309,34 @@
           "visuallyAccessible": false,
           "compassDirection": 243,
           "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63145850",
+          "name": "Vlietdijk",
+          "town": "Rosmalen",
+          "street": "Vlietdijk",
+          "lat": 51.726251,
+          "lon": 5.359282,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 0,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63145860",
+          "name": "Vlietdijk",
+          "town": "Rosmalen",
+          "street": "Vlietdijk",
+          "lat": 51.726215,
+          "lon": 5.359065,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 158,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -76844,7 +77124,7 @@
       "website": "http://www.tilburg.nl",
       "phone": "14 013",
       "totalBusQuays": 381,
-      "inaccessibleCount": 115,
+      "inaccessibleCount": 124,
       "stops": [
         {
           "code": "NL:Q:73110520",
@@ -77379,6 +77659,34 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:73009610",
+          "name": "Gelrebaan",
+          "town": "Tilburg",
+          "street": "Ringbaan-Oost",
+          "lat": 51.569538,
+          "lon": 5.097423,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 323,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73009620",
+          "name": "Gelrebaan",
+          "town": "Tilburg",
+          "street": "Ringbaan-Oost",
+          "lat": 51.569831,
+          "lon": 5.096764,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 143,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:73008980",
           "name": "Goirkestraat",
           "town": "Tilburg",
@@ -77474,6 +77782,34 @@
           "visuallyAccessible": false,
           "compassDirection": 307,
           "mutationDate": "2019-03-14",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73080410",
+          "name": "Huibevendreef",
+          "town": "Tilburg",
+          "street": "Huibevendreef",
+          "lat": 51.576041,
+          "lon": 5.015261,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 100,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73080420",
+          "name": "Huibevendreef",
+          "town": "Tilburg",
+          "street": "Huibevendreef",
+          "lat": 51.576265,
+          "lon": 5.015288,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 280,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -77589,6 +77925,20 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:73080305",
+          "name": "Koolhovenlaan",
+          "town": "Tilburg",
+          "street": "Koolhovenlaan",
+          "lat": 51.573224,
+          "lon": 4.976683,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 278,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:73009530",
           "name": "Korvelplein",
           "town": "Tilburg",
@@ -77684,6 +78034,34 @@
           "visuallyAccessible": false,
           "compassDirection": 271,
           "mutationDate": "2019-03-14",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73084630",
+          "name": "Leidschendamstraat",
+          "town": "Tilburg",
+          "street": "Bijsterveldenlaan",
+          "lat": 51.58833,
+          "lon": 5.004977,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 312,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73084620",
+          "name": "Leidschendamstraat",
+          "town": "Tilburg",
+          "street": "Bijsterveldenlaan",
+          "lat": 51.587926,
+          "lon": 5.005092,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 132,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -77796,6 +78174,34 @@
           "visuallyAccessible": false,
           "compassDirection": 342,
           "mutationDate": "2018-12-09",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73009590",
+          "name": "Prof. Kernkampstraat",
+          "town": "Tilburg",
+          "street": "Ringbaan-Oost",
+          "lat": 51.575415,
+          "lon": 5.090526,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 304,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73009510",
+          "name": "Prof. Kernkampstraat",
+          "town": "Tilburg",
+          "street": "Ringbaan-Oost",
+          "lat": 51.575275,
+          "lon": 5.090295,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 135,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -89565,7 +89971,7 @@
       "website": "http://www.meierijstad.nl/home",
       "phone": "14 0413",
       "totalBusQuays": 120,
-      "inaccessibleCount": 46,
+      "inaccessibleCount": 48,
       "stops": [
         {
           "code": "NL:Q:65790200",
@@ -89887,6 +90293,34 @@
           "visuallyAccessible": false,
           "compassDirection": 107,
           "mutationDate": "2020-02-19",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63450040",
+          "name": "Schijndel Zuid",
+          "town": "Schijndel",
+          "street": "Structuurweg",
+          "lat": 51.604578,
+          "lon": 5.450224,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 31,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63450030",
+          "name": "Schijndel Zuid",
+          "town": "Schijndel",
+          "street": "Structuurweg",
+          "lat": 51.604731,
+          "lon": 5.449834,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 211,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -90629,31 +91063,31 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:73211250",
-          "name": "Vloeiweg",
-          "town": "Oisterwijk",
-          "street": "Vloeiweg",
-          "lat": 51.57912,
-          "lon": 5.191503,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 59,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:73211240",
           "name": "Vloeiweg",
           "town": "Oisterwijk",
           "street": "Baerdijk",
-          "lat": 51.578866,
-          "lon": 5.190306,
+          "lat": 51.578513,
+          "lon": 5.189024,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
-          "compassDirection": 259,
+          "compassDirection": 161,
           "mutationDate": "2020-02-19",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73211250",
+          "name": "Vloeiweg",
+          "town": "Oisterwijk",
+          "street": "Vloeiweg",
+          "lat": 51.578415,
+          "lon": 5.189183,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 336,
+          "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
         {
@@ -104789,7 +105223,7 @@
       "website": "http://www.waalwijk.nl",
       "phone": "(0416) 68 34 56",
       "totalBusQuays": 115,
-      "inaccessibleCount": 48,
+      "inaccessibleCount": 65,
       "stops": [
         {
           "code": "NL:Q:73300050",
@@ -104831,6 +105265,34 @@
           "visuallyAccessible": false,
           "compassDirection": 179,
           "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73300070",
+          "name": "Dick Flemmingstraat",
+          "town": "Sprang-Capelle",
+          "street": "Dick Flemmingstraat",
+          "lat": 51.669434,
+          "lon": 5.030236,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 359,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73300080",
+          "name": "Dick Flemmingstraat",
+          "town": "Sprang-Capelle",
+          "street": "Dick Flemmingstraat",
+          "lat": 51.669452,
+          "lon": 5.030092,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 179,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -105002,6 +105464,34 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:63300060",
+          "name": "Bedrijventerrein Haven",
+          "town": "Waalwijk",
+          "street": "Werijtweg",
+          "lat": 51.694955,
+          "lon": 5.075046,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 102,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63300050",
+          "name": "Bedrijventerrein Haven",
+          "town": "Waalwijk",
+          "street": "De Kroonweg",
+          "lat": 51.695356,
+          "lon": 5.0738,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 282,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:63300170",
           "name": "Burg. Smeelelaan",
           "town": "Waalwijk",
@@ -105097,6 +105587,34 @@
           "visuallyAccessible": false,
           "compassDirection": 85,
           "mutationDate": "2019-03-14",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63303120",
+          "name": "De Kroonweg",
+          "town": "Waalwijk",
+          "street": "De Kroonweg",
+          "lat": 51.698339,
+          "lon": 5.073302,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 170,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63303130",
+          "name": "De Kroonweg",
+          "town": "Waalwijk",
+          "street": "De Kroonweg",
+          "lat": 51.698348,
+          "lon": 5.073432,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 354,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -105226,6 +105744,34 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:63303080",
+          "name": "Havenweg",
+          "town": "Waalwijk",
+          "street": "Sluisweg",
+          "lat": 51.694016,
+          "lon": 5.053965,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 351,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63303090",
+          "name": "Havenweg",
+          "town": "Waalwijk",
+          "street": "Sluisweg",
+          "lat": 51.694006,
+          "lon": 5.053719,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 171,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:63300990",
           "name": "Hofstad",
           "town": "Waalwijk",
@@ -105254,6 +105800,34 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:63303070",
+          "name": "Industrieweg",
+          "town": "Waalwijk",
+          "street": "Industrieweg",
+          "lat": 51.697392,
+          "lon": 5.062659,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 46,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63303060",
+          "name": "Industrieweg",
+          "town": "Waalwijk",
+          "street": "Industrieweg",
+          "lat": 51.697435,
+          "lon": 5.062598,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 226,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:63300130",
           "name": "Leeuwenbekstraat",
           "town": "Waalwijk",
@@ -105268,16 +105842,58 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:63303010",
+          "name": "Pakketweg",
+          "town": "Waalwijk",
+          "street": "Pakketweg",
+          "lat": 51.701779,
+          "lon": 5.068924,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 260,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63303000",
+          "name": "Pakketweg",
+          "town": "Waalwijk",
+          "street": "Pakketweg",
+          "lat": 51.701599,
+          "lon": 5.068997,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 80,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:73400003",
           "name": "Pompweg",
           "town": "Waalwijk",
           "street": "Pompweg",
-          "lat": 51.706025,
-          "lon": 5.040031,
+          "lat": 51.705996,
+          "lon": 5.041015,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 247,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63303030",
+          "name": "Pompweg",
+          "town": "Waalwijk",
+          "street": "Pompweg",
+          "lat": 51.705888,
+          "lon": 5.041031,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 91,
           "mutationDate": null,
           "concessionProvider": "PNB"
         },
@@ -105321,6 +105937,34 @@
           "visuallyAccessible": false,
           "compassDirection": 354,
           "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63303050",
+          "name": "Schutweg",
+          "town": "Waalwijk",
+          "street": "Midden-Brabantweg",
+          "lat": 51.699232,
+          "lon": 5.039305,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 354,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63303040",
+          "name": "Schutweg",
+          "town": "Waalwijk",
+          "street": "Midden-Brabantweg",
+          "lat": 51.699024,
+          "lon": 5.039102,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 174,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -105377,6 +106021,34 @@
           "visuallyAccessible": true,
           "compassDirection": 265,
           "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63303110",
+          "name": "Veerweg",
+          "town": "Waalwijk",
+          "street": "Sluisweg",
+          "lat": 51.703847,
+          "lon": 5.052193,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 173,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63303100",
+          "name": "Veerweg",
+          "town": "Waalwijk",
+          "street": "Sluisweg",
+          "lat": 51.703863,
+          "lon": 5.052374,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 353,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -105471,8 +106143,8 @@
       "email": "Gemeente@oss.nl",
       "website": "http://www.oss.nl",
       "phone": "14 0412",
-      "totalBusQuays": 137,
-      "inaccessibleCount": 101,
+      "totalBusQuays": 136,
+      "inaccessibleCount": 109,
       "stops": [
         {
           "code": "NL:Q:62540100",
@@ -105783,20 +106455,6 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:62340001",
-          "name": "Heesterseweg",
-          "town": "Geffen",
-          "street": "Heesterseweg",
-          "lat": 51.737703,
-          "lon": 5.472519,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 119,
-          "mutationDate": null,
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:62340370",
           "name": "Heesterseweg",
           "town": "Geffen",
@@ -106077,6 +106735,34 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:62460290",
+          "name": "Dorpsstraat",
+          "town": "Lithoijen",
+          "street": "Molenweg",
+          "lat": 51.799315,
+          "lon": 5.462355,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 116,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:62460280",
+          "name": "Dorpsstraat",
+          "town": "Lithoijen",
+          "street": "Molenweg",
+          "lat": 51.79936,
+          "lon": 5.462384,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 296,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:62460060",
           "name": "Kerk",
           "town": "Lithoijen",
@@ -106102,6 +106788,34 @@
           "visuallyAccessible": false,
           "compassDirection": 307,
           "mutationDate": "2018-11-15",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:62460260",
+          "name": "Sluisstraat",
+          "town": "Lithoijen",
+          "street": "Molenweg",
+          "lat": 51.806062,
+          "lon": 5.453725,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 265,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:62460270",
+          "name": "Sluisstraat",
+          "town": "Lithoijen",
+          "street": "Molenweg",
+          "lat": 51.80599,
+          "lon": 5.453725,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 85,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -106525,6 +107239,20 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:62440160",
+          "name": "Joannes Zwijsenlaan",
+          "town": "Oss",
+          "street": "Dr. Saal van Zwanenbergsingel",
+          "lat": 51.756062,
+          "lon": 5.523229,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 132,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:62440370",
           "name": "Joannes Zwijsenlaan",
           "town": "Oss",
@@ -106665,6 +107393,34 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:62440060",
+          "name": "Mondriaanlaan",
+          "town": "Oss",
+          "street": "Mondriaanlaan",
+          "lat": 51.753397,
+          "lon": 5.527276,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 146,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:62440050",
+          "name": "Mondriaanlaan",
+          "town": "Oss",
+          "street": "Mondriaanlaan",
+          "lat": 51.753486,
+          "lon": 5.527479,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 326,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:62447180",
           "name": "Oostwal",
           "town": "Oss",
@@ -106703,6 +107459,34 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 242,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:62440270",
+          "name": "Station Zuidzijde",
+          "town": "Oss",
+          "street": "Gasstraat",
+          "lat": 51.764476,
+          "lon": 5.53041,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 245,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:62440280",
+          "name": "Station Zuidzijde",
+          "town": "Oss",
+          "street": "Gasstraat",
+          "lat": 51.764431,
+          "lon": 5.530584,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 65,
           "mutationDate": null,
           "concessionProvider": "PNB"
         },
@@ -108168,7 +108952,7 @@
       "website": "http://www.sint-michielsgestel.nl",
       "phone": "(073) 553 11 11",
       "totalBusQuays": 73,
-      "inaccessibleCount": 34,
+      "inaccessibleCount": 39,
       "stops": [
         {
           "code": "NL:Q:63240020",
@@ -108619,6 +109403,48 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:63250330",
+          "name": "Halder",
+          "town": "Sint-Michielsgestel",
+          "street": "Vughterweg",
+          "lat": 51.648696,
+          "lon": 5.321287,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 112,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63250340",
+          "name": "Halder",
+          "town": "Sint-Michielsgestel",
+          "street": "Vughterweg",
+          "lat": 51.648766,
+          "lon": 5.321329,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 292,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63250195",
+          "name": "Meanderplein",
+          "town": "Sint-Michielsgestel",
+          "street": "Theerestraat",
+          "lat": 51.640075,
+          "lon": 5.345452,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 148,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:63250020",
           "name": "Ruwenberg",
           "town": "Sint-Michielsgestel",
@@ -108644,6 +109470,34 @@
           "visuallyAccessible": false,
           "compassDirection": 53,
           "mutationDate": "2020-02-19",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63250320",
+          "name": "Theerestraat",
+          "town": "Sint-Michielsgestel",
+          "street": "Theerestraat",
+          "lat": 51.643434,
+          "lon": 5.33902,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 120,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63250310",
+          "name": "Theerestraat",
+          "town": "Sint-Michielsgestel",
+          "street": "Theerestraat",
+          "lat": 51.643578,
+          "lon": 5.33915,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 300,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         }
       ]
@@ -113218,7 +114072,7 @@
       "website": "http://www.gilzerijen.nl",
       "phone": "14 0161",
       "totalBusQuays": 37,
-      "inaccessibleCount": 19,
+      "inaccessibleCount": 20,
       "stops": [
         {
           "code": "NL:Q:73230210",
@@ -113287,6 +114141,20 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 235,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73231040",
+          "name": "Midden-Brabant Poort",
+          "town": "Gilze",
+          "street": "Tilburgsebaan",
+          "lat": 51.545345,
+          "lon": 4.955311,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 233,
           "mutationDate": null,
           "concessionProvider": "PNB"
         },
@@ -116079,7 +116947,7 @@
       "website": "http://www.goirle.nl",
       "phone": "(013) 531 06 10",
       "totalBusQuays": 60,
-      "inaccessibleCount": 17,
+      "inaccessibleCount": 20,
       "stops": [
         {
           "code": "NL:Q:73019010",
@@ -116135,6 +117003,20 @@
           "visuallyAccessible": false,
           "compassDirection": 187,
           "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73010270",
+          "name": "Baronielaan",
+          "town": "Goirle",
+          "street": "Kempenlaan",
+          "lat": 51.527757,
+          "lon": 5.053964,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 323,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -116204,6 +117086,34 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 353,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73011920",
+          "name": "Sporenring",
+          "town": "Goirle",
+          "street": "Rillaerse-Baan",
+          "lat": 51.529502,
+          "lon": 5.068732,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 75,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:73011910",
+          "name": "Sporenring",
+          "town": "Goirle",
+          "street": "Sporenring",
+          "lat": 51.529673,
+          "lon": 5.06863,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 255,
           "mutationDate": null,
           "concessionProvider": "PNB"
         },
@@ -170279,7 +171189,7 @@
       "website": "http://www.vught.nl",
       "phone": "(073) 658 06 80",
       "totalBusQuays": 97,
-      "inaccessibleCount": 43,
+      "inaccessibleCount": 45,
       "stops": [
         {
           "code": "NL:Q:62120040",
@@ -170314,8 +171224,8 @@
           "name": "St. Lambertusstraat",
           "town": "Cromvoirt",
           "street": "Speelterrein 'Battle Axe'",
-          "lat": 51.660366,
-          "lon": 5.232226,
+          "lat": 51.66024,
+          "lon": 5.232082,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
@@ -170772,6 +171682,20 @@
           "concessionProvider": "PNB"
         },
         {
+          "code": "NL:Q:62114020",
+          "name": "Maarten Trompstraat",
+          "town": "Vught",
+          "street": "Maarten Trompstraat",
+          "lat": 51.648923,
+          "lon": 5.290336,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 350,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
           "code": "NL:Q:62118200",
           "name": "Moleneindplein",
           "town": "Vught",
@@ -170867,6 +171791,20 @@
           "visuallyAccessible": false,
           "compassDirection": 9,
           "mutationDate": "2020-02-19",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:62114010",
+          "name": "Wolfskamerweg",
+          "town": "Vught",
+          "street": "Wolfskamerweg",
+          "lat": 51.643215,
+          "lon": 5.289756,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 85,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {
@@ -259571,7 +260509,7 @@
       "website": "http://www.woensdrecht.nl",
       "phone": "14 0164",
       "totalBusQuays": 38,
-      "inaccessibleCount": 12,
+      "inaccessibleCount": 14,
       "stops": [
         {
           "code": "NL:Q:72830001",
@@ -259613,6 +260551,34 @@
           "visuallyAccessible": false,
           "compassDirection": 2,
           "mutationDate": "2019-02-07",
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:72830110",
+          "name": "Middenweg",
+          "town": "Hoogerheide",
+          "street": "Postweg",
+          "lat": 51.427316,
+          "lon": 4.344235,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 176,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:72830100",
+          "name": "Middenweg",
+          "town": "Hoogerheide",
+          "street": "Postweg",
+          "lat": 51.427291,
+          "lon": 4.344465,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 345,
+          "mutationDate": null,
           "concessionProvider": "PNB"
         },
         {

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-14T06:24:35.391Z",
+  "generated": "2026-12-15T06:18:36.229Z",
   "totals": {
-    "totalBusQuays": 42564,
-    "inaccessibleBusQuays": 28109,
+    "totalBusQuays": 42561,
+    "inaccessibleBusQuays": 28178,
     "inaccessiblePct": 66,
-    "wheelchairInaccessible": 20233,
+    "wheelchairInaccessible": 20302,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26467,
+    "visuallyInaccessible": 26537,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -263,11 +263,11 @@
       "name": "Gemeente Tilburg",
       "type": "gemeente",
       "total": 381,
-      "inaccessible": 115,
-      "pct": 30,
-      "wheelchair": 77,
-      "visual": 105,
-      "noShelter": 72
+      "inaccessible": 124,
+      "pct": 33,
+      "wheelchair": 86,
+      "visual": 114,
+      "noShelter": 81
     },
     {
       "code": "G0772",
@@ -608,11 +608,11 @@
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37322,
-      "inaccessible": 24198,
+      "total": 37319,
+      "inaccessible": 24267,
       "pct": 65,
-      "wheelchair": 17328,
-      "visual": 22759
+      "wheelchair": 17397,
+      "visual": 22829
     },
     {
       "type": "provincie",
@@ -644,9 +644,9 @@
   ],
   "conclusions": {
     "hasZeroPct": false,
-    "gemeentesOver50": 261,
+    "gemeentesOver50": 263,
     "totalGemeentes": 343,
-    "gemeentesOver50Pct": 76,
+    "gemeentesOver50Pct": 77,
     "visualPct": 62,
     "wheelchairPct": 48,
     "wsPct": 95,
