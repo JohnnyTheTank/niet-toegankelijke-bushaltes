@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-15T06:18:36.229Z",
+  "generated": "2026-12-16T06:13:36.199Z",
   "totals": {
-    "totalBusQuays": 42561,
-    "inaccessibleBusQuays": 28178,
+    "totalBusQuays": 42551,
+    "inaccessibleBusQuays": 28204,
     "inaccessiblePct": 66,
-    "wheelchairInaccessible": 20302,
+    "wheelchairInaccessible": 20324,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26537,
+    "visuallyInaccessible": 26563,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -80,11 +80,11 @@
       "code": "G0189",
       "name": "Gemeente Wierden",
       "type": "gemeente",
-      "total": 29,
-      "inaccessible": 29,
+      "total": 30,
+      "inaccessible": 30,
       "pct": 100,
       "wheelchair": 23,
-      "visual": 29,
+      "visual": 30,
       "noShelter": 13
     },
     {
@@ -148,12 +148,12 @@
       "code": "G0363",
       "name": "Gemeente Amsterdam",
       "type": "gemeente",
-      "total": 1106,
-      "inaccessible": 492,
-      "pct": 44,
-      "wheelchair": 379,
-      "visual": 469,
-      "noShelter": 265
+      "total": 1103,
+      "inaccessible": 491,
+      "pct": 45,
+      "wheelchair": 378,
+      "visual": 468,
+      "noShelter": 264
     },
     {
       "code": "G0114",
@@ -171,14 +171,25 @@
       "name": "Gemeente Súdwest-Fryslân",
       "type": "gemeente",
       "total": 347,
-      "inaccessible": 308,
+      "inaccessible": 309,
       "pct": 89,
-      "wheelchair": 269,
-      "visual": 306,
-      "noShelter": 234
+      "wheelchair": 270,
+      "visual": 307,
+      "noShelter": 235
     }
   ],
   "bestGemeentes": [
+    {
+      "code": "G0164",
+      "name": "Gemeente Hengelo",
+      "type": "gemeente",
+      "total": 164,
+      "inaccessible": 7,
+      "pct": 4,
+      "wheelchair": 3,
+      "visual": 7,
+      "noShelter": 4
+    },
     {
       "code": "G0307",
       "name": "Gemeente Amersfoort",
@@ -189,17 +200,6 @@
       "wheelchair": 16,
       "visual": 18,
       "noShelter": 15
-    },
-    {
-      "code": "G0164",
-      "name": "Gemeente Hengelo",
-      "type": "gemeente",
-      "total": 172,
-      "inaccessible": 13,
-      "pct": 8,
-      "wheelchair": 9,
-      "visual": 13,
-      "noShelter": 9
     },
     {
       "code": "G0879",
@@ -339,12 +339,12 @@
       "code": "G0363",
       "name": "Gemeente Amsterdam",
       "type": "gemeente",
-      "total": 1106,
-      "inaccessible": 492,
-      "pct": 44,
-      "wheelchair": 379,
-      "visual": 469,
-      "noShelter": 265
+      "total": 1103,
+      "inaccessible": 491,
+      "pct": 45,
+      "wheelchair": 378,
+      "visual": 468,
+      "noShelter": 264
     },
     {
       "code": "G0080",
@@ -362,11 +362,11 @@
       "name": "Gemeente Almere",
       "type": "gemeente",
       "total": 260,
-      "inaccessible": 151,
+      "inaccessible": 152,
       "pct": 58,
-      "wheelchair": 28,
-      "visual": 150,
-      "noShelter": 28
+      "wheelchair": 29,
+      "visual": 151,
+      "noShelter": 29
     },
     {
       "code": "G0599",
@@ -405,12 +405,12 @@
       "code": "G0153",
       "name": "Gemeente Enschede",
       "type": "gemeente",
-      "total": 311,
-      "inaccessible": 254,
+      "total": 320,
+      "inaccessible": 261,
       "pct": 82,
-      "wheelchair": 83,
-      "visual": 250,
-      "noShelter": 118
+      "wheelchair": 85,
+      "visual": 257,
+      "noShelter": 121
     }
   ],
   "provincies": [
@@ -463,11 +463,11 @@
       "name": "Provincie Zuid-Holland",
       "type": "provincie",
       "total": 390,
-      "inaccessible": 291,
+      "inaccessible": 293,
       "pct": 75,
-      "wheelchair": 148,
-      "visual": 286,
-      "noShelter": 79
+      "wheelchair": 150,
+      "visual": 288,
+      "noShelter": 81
     },
     {
       "code": "P0025",
@@ -496,21 +496,21 @@
       "name": "Provincie Fryslân",
       "type": "provincie",
       "total": 394,
-      "inaccessible": 250,
-      "pct": 63,
-      "wheelchair": 195,
-      "visual": 230,
-      "noShelter": 156
+      "inaccessible": 252,
+      "pct": 64,
+      "wheelchair": 197,
+      "visual": 232,
+      "noShelter": 158
     },
     {
       "code": "P0031",
       "name": "Provincie Limburg",
       "type": "provincie",
-      "total": 320,
-      "inaccessible": 202,
+      "total": 318,
+      "inaccessible": 201,
       "pct": 63,
       "wheelchair": 148,
-      "visual": 181,
+      "visual": 180,
       "noShelter": 124
     },
     {
@@ -597,40 +597,40 @@
       "name": "Hollandse Delta",
       "type": "waterschap",
       "total": 130,
-      "inaccessible": 118,
-      "pct": 91,
-      "wheelchair": 108,
-      "visual": 118,
-      "noShelter": 98
+      "inaccessible": 120,
+      "pct": 92,
+      "wheelchair": 110,
+      "visual": 120,
+      "noShelter": 100
     }
   ],
   "authorityTypes": [
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37319,
-      "inaccessible": 24267,
+      "total": 37311,
+      "inaccessible": 24288,
       "pct": 65,
-      "wheelchair": 17397,
-      "visual": 22829
+      "wheelchair": 17413,
+      "visual": 22850
     },
     {
       "type": "provincie",
       "label": "Provincie",
-      "total": 4264,
-      "inaccessible": 3054,
+      "total": 4262,
+      "inaccessible": 3057,
       "pct": 72,
-      "wheelchair": 2124,
-      "visual": 2870
+      "wheelchair": 2128,
+      "visual": 2873
     },
     {
       "type": "waterschap",
       "label": "Waterschap",
       "total": 680,
-      "inaccessible": 646,
+      "inaccessible": 648,
       "pct": 95,
-      "wheelchair": 630,
-      "visual": 639
+      "wheelchair": 632,
+      "visual": 641
     },
     {
       "type": "rijkswaterstaat",
@@ -644,16 +644,16 @@
   ],
   "conclusions": {
     "hasZeroPct": false,
-    "gemeentesOver50": 263,
+    "gemeentesOver50": 262,
     "totalGemeentes": 343,
-    "gemeentesOver50Pct": 77,
+    "gemeentesOver50Pct": 76,
     "visualPct": 62,
     "wheelchairPct": 48,
     "wsPct": 95,
     "bestCityName": "Gemeente Amersfoort",
     "bestCityPct": 6,
     "bestCityTotal": 286,
-    "shelterPct": 66,
+    "shelterPct": 67,
     "top10Pct": 13
   }
 }
