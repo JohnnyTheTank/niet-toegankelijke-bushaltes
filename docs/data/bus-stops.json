@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16T06:13:36.186Z",
+  "generated": "2026-12-17T06:13:35.478Z",
   "totals": {
-    "totalBusQuays": 42551,
-    "inaccessibleBusQuays": 28204,
+    "totalBusQuays": 42546,
+    "inaccessibleBusQuays": 28223,
     "authorities": 382
   },
   "authorities": {
@@ -12534,7 +12534,7 @@
         },
         {
           "code": "NL:Q:45861001",
-          "name": "Hankate",
+          "name": "Hancate",
           "town": "Hankate",
           "street": "Ommerweg",
           "lat": 52.434109,
@@ -12548,7 +12548,7 @@
         },
         {
           "code": "NL:Q:45861002",
-          "name": "Hankate",
+          "name": "Hancate",
           "town": "Hankate",
           "street": "Ommerweg",
           "lat": 52.434028,
@@ -45850,20 +45850,6 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:63000970",
-          "name": "Hintham",
-          "town": "Hintham",
-          "street": "Hintham",
-          "lat": 51.700178,
-          "lon": 5.339307,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 98,
-          "mutationDate": "2019-02-07",
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:62140810",
           "name": "Binckhorst",
           "town": "Kruisstraat",
@@ -46211,6 +46197,20 @@
           "visuallyAccessible": false,
           "compassDirection": 4,
           "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:63000970",
+          "name": "Hintham",
+          "town": "Rosmalen",
+          "street": "Hintham",
+          "lat": 51.700178,
+          "lon": 5.339307,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 98,
+          "mutationDate": "2019-02-07",
           "concessionProvider": "PNB"
         },
         {
@@ -47338,8 +47338,8 @@
       "email": "bestuurssecretariaat@westbetuwe.nl",
       "website": "http://www.westbetuwe.nl/",
       "phone": null,
-      "totalBusQuays": 173,
-      "inaccessibleCount": 147,
+      "totalBusQuays": 170,
+      "inaccessibleCount": 144,
       "stops": [
         {
           "code": "NL:Q:51769120",
@@ -48644,17 +48644,31 @@
           "concessionProvider": "GLD"
         },
         {
-          "code": "NL:Q:61380250",
+          "code": "NL:Q:61380150",
           "name": "Dreef",
           "town": "Ophemert",
-          "street": "Pippertsestraat",
-          "lat": 51.850699,
-          "lon": 5.386796,
+          "street": "Molenstraat",
+          "lat": 51.845962,
+          "lon": 5.391411,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
-          "compassDirection": 226,
-          "mutationDate": null,
+          "compassDirection": 252,
+          "mutationDate": "2020-02-19",
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:61380080",
+          "name": "Dreef",
+          "town": "Ophemert",
+          "street": "Dreef",
+          "lat": 51.845998,
+          "lon": 5.391658,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 60,
+          "mutationDate": "2020-02-19",
           "concessionProvider": "GLD"
         },
         {
@@ -48687,7 +48701,7 @@
         },
         {
           "code": "NL:Q:61380060",
-          "name": "Griendesteeg",
+          "name": "Kapelstraat",
           "town": "Ophemert",
           "street": "Kapelstraat",
           "lat": 51.84412,
@@ -48701,7 +48715,7 @@
         },
         {
           "code": "NL:Q:61380170",
-          "name": "Griendesteeg",
+          "name": "Kapelstraat",
           "town": "Ophemert",
           "street": "Kapelstraat",
           "lat": 51.844165,
@@ -48711,34 +48725,6 @@
           "visuallyAccessible": false,
           "compassDirection": 251,
           "mutationDate": "2019-01-04",
-          "concessionProvider": "GLD"
-        },
-        {
-          "code": "NL:Q:61380240",
-          "name": "Kapelstraat",
-          "town": "Ophemert",
-          "street": "Bommelsestraat",
-          "lat": 51.848218,
-          "lon": 5.380918,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 46,
-          "mutationDate": null,
-          "concessionProvider": "GLD"
-        },
-        {
-          "code": "NL:Q:61380230",
-          "name": "Kapelstraat",
-          "town": "Ophemert",
-          "street": "Bommelsestraat",
-          "lat": 51.848326,
-          "lon": 5.380802,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 231,
-          "mutationDate": null,
           "concessionProvider": "GLD"
         },
         {
@@ -48767,34 +48753,6 @@
           "visuallyAccessible": false,
           "compassDirection": 71,
           "mutationDate": "2019-01-04",
-          "concessionProvider": "GLD"
-        },
-        {
-          "code": "NL:Q:61380080",
-          "name": "Vivo",
-          "town": "Ophemert",
-          "street": "Dreef",
-          "lat": 51.845998,
-          "lon": 5.391658,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 60,
-          "mutationDate": "2020-02-19",
-          "concessionProvider": "GLD"
-        },
-        {
-          "code": "NL:Q:61380150",
-          "name": "Vivo",
-          "town": "Ophemert",
-          "street": "Molenstraat",
-          "lat": 51.845962,
-          "lon": 5.391411,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 252,
-          "mutationDate": "2020-02-19",
           "concessionProvider": "GLD"
         },
         {
@@ -136220,8 +136178,8 @@
       "email": "ibdienstpost@denhaag.nl",
       "website": "http://www.denhaag.nl",
       "phone": "14 070",
-      "totalBusQuays": 701,
-      "inaccessibleCount": 555,
+      "totalBusQuays": 702,
+      "inaccessibleCount": 556,
       "stops": [
         {
           "code": "NL:Q:32011001",
@@ -142674,6 +142632,20 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 53,
+          "mutationDate": null,
+          "concessionProvider": "MRDH"
+        },
+        {
+          "code": "NL:Q:32022650",
+          "name": "Ternoot",
+          "town": "'s-Gravenhage",
+          "street": "Juliana van Stolberglaan",
+          "lat": 52.081545,
+          "lon": 4.332822,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 151,
           "mutationDate": null,
           "concessionProvider": "MRDH"
         },
@@ -204595,7 +204567,7 @@
       "email": "gemeente@amsterdam.nl",
       "website": "http://www.amsterdam.nl",
       "phone": "14 020",
-      "totalBusQuays": 1103,
+      "totalBusQuays": 1100,
       "inaccessibleCount": 491,
       "stops": [
         {
@@ -204865,6 +204837,34 @@
           "concessionProvider": "VRA"
         },
         {
+          "code": "NL:Q:30007310",
+          "name": "Apollolaan",
+          "town": "Amsterdam",
+          "street": "Stadionweg",
+          "lat": 52.348141,
+          "lon": 4.882065,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 64,
+          "mutationDate": "2020-05-24",
+          "concessionProvider": "VRA"
+        },
+        {
+          "code": "NL:Q:30007309",
+          "name": "Apollolaan",
+          "town": "Amsterdam",
+          "street": "Stadionweg",
+          "lat": 52.348221,
+          "lon": 4.881932,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 243,
+          "mutationDate": "2020-05-24",
+          "concessionProvider": "VRA"
+        },
+        {
           "code": "NL:Q:30001224",
           "name": "Appelweg",
           "town": "Amsterdam",
@@ -205127,6 +205127,20 @@
           "wheelchairAccessible": true,
           "visuallyAccessible": false,
           "compassDirection": 106,
+          "mutationDate": "2020-05-24",
+          "concessionProvider": "VRA"
+        },
+        {
+          "code": "NL:Q:30007307",
+          "name": "Beethovenstraat",
+          "town": "Amsterdam",
+          "street": "Schubertstraat",
+          "lat": 52.347037,
+          "lon": 4.878247,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 270,
           "mutationDate": "2020-05-24",
           "concessionProvider": "VRA"
         },
@@ -205603,20 +205617,6 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 160,
-          "mutationDate": "2020-05-24",
-          "concessionProvider": "VRA"
-        },
-        {
-          "code": "NL:Q:57132130",
-          "name": "C. Krusemanstraat",
-          "town": "Amsterdam",
-          "street": "Cornelis Krusemanstraat",
-          "lat": 52.350112,
-          "lon": 4.858149,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 252,
           "mutationDate": "2020-05-24",
           "concessionProvider": "VRA"
         },
@@ -206559,6 +206559,20 @@
           "concessionProvider": "VRA"
         },
         {
+          "code": "NL:Q:57140030",
+          "name": "Guido Gezellestraat",
+          "town": "Amsterdam",
+          "street": "Diepenbrockstraat",
+          "lat": 52.345259,
+          "lon": 4.882678,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 322,
+          "mutationDate": "2020-05-24",
+          "concessionProvider": "VRA"
+        },
+        {
           "code": "NL:Q:57140040",
           "name": "Guido Gezellestraat",
           "town": "Amsterdam",
@@ -206569,20 +206583,6 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 140,
-          "mutationDate": "2020-05-24",
-          "concessionProvider": "VRA"
-        },
-        {
-          "code": "NL:Q:57140030",
-          "name": "Guido Gezellestraat",
-          "town": "Amsterdam",
-          "street": "Diepenbrockstraat",
-          "lat": 52.345098,
-          "lon": 4.882951,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 304,
           "mutationDate": "2020-05-24",
           "concessionProvider": "VRA"
         },
@@ -208939,6 +208939,34 @@
           "concessionProvider": "VRA"
         },
         {
+          "code": "NL:Q:30009071",
+          "name": "Scheldestraat",
+          "town": "Amsterdam",
+          "street": "Churchill-laan",
+          "lat": 52.347346,
+          "lon": 4.889633,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 273,
+          "mutationDate": "2020-05-24",
+          "concessionProvider": "VRA"
+        },
+        {
+          "code": "NL:Q:30009070",
+          "name": "Scheldestraat",
+          "town": "Amsterdam",
+          "street": "Churchill-laan",
+          "lat": 52.347013,
+          "lon": 4.889592,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 93,
+          "mutationDate": "2020-05-24",
+          "concessionProvider": "VRA"
+        },
+        {
           "code": "NL:Q:30001012",
           "name": "Schellingwouderdijk 175",
           "town": "Amsterdam",
@@ -210000,62 +210028,6 @@
           "visuallyAccessible": false,
           "compassDirection": 63,
           "mutationDate": "2014-09-17",
-          "concessionProvider": "VRA"
-        },
-        {
-          "code": "NL:Q:30009141",
-          "name": "Victorieplein",
-          "town": "Amsterdam",
-          "street": "Vrijheidslaan",
-          "lat": 52.346293,
-          "lon": 4.904511,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 261,
-          "mutationDate": "2019-03-01",
-          "concessionProvider": "VRA"
-        },
-        {
-          "code": "NL:Q:30009171",
-          "name": "Victorieplein",
-          "town": "Amsterdam",
-          "street": "Rijnstraat",
-          "lat": 52.345507,
-          "lon": 4.905664,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 345,
-          "mutationDate": "2019-04-01",
-          "concessionProvider": "VRA"
-        },
-        {
-          "code": "NL:Q:30009170",
-          "name": "Victorieplein",
-          "town": "Amsterdam",
-          "street": "Rijnstraat",
-          "lat": 52.345523,
-          "lon": 4.905341,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 161,
-          "mutationDate": "2019-04-01",
-          "concessionProvider": "VRA"
-        },
-        {
-          "code": "NL:Q:30009009",
-          "name": "Victorieplein",
-          "town": "Amsterdam",
-          "street": "",
-          "lat": 52.346166,
-          "lon": 4.904307,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 261,
-          "mutationDate": "2018-10-24",
           "concessionProvider": "VRA"
         },
         {
@@ -226222,7 +226194,7 @@
       "website": "http://www.bronckhorst.nl",
       "phone": "(0575) 75 02 50",
       "totalBusQuays": 107,
-      "inaccessibleCount": 91,
+      "inaccessibleCount": 93,
       "stops": [
         {
           "code": "NL:Q:41530030",
@@ -227019,6 +226991,34 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 289,
+          "mutationDate": null,
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:41310130",
+          "name": "Hoetinkhof",
+          "town": "Vorden",
+          "street": "Zutphenseweg",
+          "lat": 52.106038,
+          "lon": 6.3061,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 311,
+          "mutationDate": null,
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:41310120",
+          "name": "Hoetinkhof",
+          "town": "Vorden",
+          "street": "Zutphenseweg",
+          "lat": 52.105896,
+          "lon": 6.305922,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 131,
           "mutationDate": null,
           "concessionProvider": "GLD"
         },
@@ -246050,7 +246050,7 @@
       "website": "http://www.apeldoorn.nl",
       "phone": "14 055",
       "totalBusQuays": 329,
-      "inaccessibleCount": 219,
+      "inaccessibleCount": 223,
       "stops": [
         {
           "code": "NL:Q:60000094",
@@ -246764,6 +246764,34 @@
           "visuallyAccessible": false,
           "compassDirection": 187,
           "mutationDate": "2014-09-11",
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:40551333",
+          "name": "Elleboogweg",
+          "town": "Apeldoorn",
+          "street": "Eendrachtstraat",
+          "lat": 52.199,
+          "lon": 5.950711,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 247,
+          "mutationDate": null,
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:40551332",
+          "name": "Elleboogweg",
+          "town": "Apeldoorn",
+          "street": "Hoenderparkweg",
+          "lat": 52.198389,
+          "lon": 5.95063,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 334,
+          "mutationDate": null,
           "concessionProvider": "GLD"
         },
         {
@@ -249074,6 +249102,34 @@
           "visuallyAccessible": false,
           "compassDirection": 252,
           "mutationDate": "2020-02-19",
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:40471297",
+          "name": "Rumah Saya",
+          "town": "Ugchelen",
+          "street": "Bouwhofweg",
+          "lat": 52.189678,
+          "lon": 5.947244,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 295,
+          "mutationDate": null,
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:40471296",
+          "name": "Rumah Saya",
+          "town": "Ugchelen",
+          "street": "Klein Hattem",
+          "lat": 52.189959,
+          "lon": 5.946706,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 179,
+          "mutationDate": null,
           "concessionProvider": "GLD"
         },
         {
@@ -254394,7 +254450,7 @@
         },
         {
           "code": "NL:Q:45860010",
-          "name": "Hankate",
+          "name": "Hancate",
           "town": "Hankate",
           "street": "Hancateweg West",
           "lat": 52.43377,
@@ -260666,30 +260722,30 @@
           "concessionProvider": "PNB"
         },
         {
-          "code": "NL:Q:72830110",
-          "name": "Middenweg",
-          "town": "Hoogerheide",
-          "street": "Postweg",
-          "lat": 51.427316,
-          "lon": 4.344235,
-          "shelter": false,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 176,
-          "mutationDate": null,
-          "concessionProvider": "PNB"
-        },
-        {
           "code": "NL:Q:72830100",
           "name": "Middenweg",
           "town": "Hoogerheide",
           "street": "Postweg",
-          "lat": 51.427291,
-          "lon": 4.344465,
+          "lat": 51.428628,
+          "lon": 4.344205,
           "shelter": false,
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
-          "compassDirection": 345,
+          "compassDirection": 352,
+          "mutationDate": null,
+          "concessionProvider": "PNB"
+        },
+        {
+          "code": "NL:Q:72830110",
+          "name": "Middenweg",
+          "town": "Hoogerheide",
+          "street": "Postweg",
+          "lat": 51.428187,
+          "lon": 4.344114,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 176,
           "mutationDate": null,
           "concessionProvider": "PNB"
         },
@@ -261665,7 +261721,7 @@
       "website": "http://www.ede.nl",
       "phone": "14 0318",
       "totalBusQuays": 224,
-      "inaccessibleCount": 131,
+      "inaccessibleCount": 136,
       "stops": [
         {
           "code": "NL:Q:91000030",
@@ -262085,6 +262141,34 @@
           "visuallyAccessible": false,
           "compassDirection": 92,
           "mutationDate": "2019-03-14",
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:40610080",
+          "name": "Brigadelaan",
+          "town": "Ede",
+          "street": "Generaal Hackettlaan",
+          "lat": 52.036481,
+          "lon": 5.680036,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 203,
+          "mutationDate": null,
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:40610070",
+          "name": "Brigadelaan",
+          "town": "Ede",
+          "street": "Generaal Hackettlaan",
+          "lat": 52.036426,
+          "lon": 5.680239,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 23,
+          "mutationDate": null,
           "concessionProvider": "GLD"
         },
         {
@@ -262690,6 +262774,20 @@
           "concessionProvider": "GLD"
         },
         {
+          "code": "NL:Q:40610060",
+          "name": "Piet Romboutlaan",
+          "town": "Ede",
+          "street": "Generaal Hackettlaan",
+          "lat": 52.039525,
+          "lon": 5.691803,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 220,
+          "mutationDate": null,
+          "concessionProvider": "GLD"
+        },
+        {
           "code": "NL:Q:40513037",
           "name": "Prof. Oudpark",
           "town": "Ede",
@@ -263289,6 +263387,34 @@
           "visuallyAccessible": false,
           "compassDirection": 323,
           "mutationDate": "2014-08-27",
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:40759150",
+          "name": "Tijdelijke Halte",
+          "town": "Lunteren",
+          "street": "Dorpsstraat",
+          "lat": 52.082654,
+          "lon": 5.623295,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 310,
+          "mutationDate": null,
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:40759140",
+          "name": "Tijdelijke Halte",
+          "town": "Lunteren",
+          "street": "Beeklaantje",
+          "lat": 52.082529,
+          "lon": 5.62312,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 130,
+          "mutationDate": null,
           "concessionProvider": "GLD"
         },
         {
@@ -291756,7 +291882,7 @@
       "website": "http://www.barneveld.nl",
       "phone": "14 0342",
       "totalBusQuays": 123,
-      "inaccessibleCount": 80,
+      "inaccessibleCount": 81,
       "stops": [
         {
           "code": "NL:Q:60000021",
@@ -291994,6 +292120,20 @@
           "visuallyAccessible": false,
           "compassDirection": 130,
           "mutationDate": "2020-02-19",
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:40760570",
+          "name": "Harselaar West",
+          "town": "Barneveld",
+          "street": "Nijkerkerweg",
+          "lat": 52.164266,
+          "lon": 5.572792,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 186,
+          "mutationDate": null,
           "concessionProvider": "GLD"
         },
         {
@@ -292887,7 +293027,7 @@
       "website": "https://www.gelderland.nl",
       "phone": "(026) 359 99 99",
       "totalBusQuays": 724,
-      "inaccessibleCount": 534,
+      "inaccessibleCount": 536,
       "stops": [
         {
           "code": "NL:Q:40344001",
@@ -298476,6 +298616,20 @@
           "concessionProvider": "GLD"
         },
         {
+          "code": "NL:Q:40420150",
+          "name": "Indoornik",
+          "town": "Randwijk",
+          "street": "Knoppersweg",
+          "lat": 51.942665,
+          "lon": 5.712742,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 152,
+          "mutationDate": null,
+          "concessionProvider": "GLD"
+        },
+        {
           "code": "NL:Q:40420040",
           "name": "Nijburgsestraat",
           "town": "Randwijk",
@@ -299551,6 +299705,20 @@
           "visuallyAccessible": false,
           "compassDirection": 265,
           "mutationDate": "2019-01-04",
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:40406040",
+          "name": "Campus/Omnia",
+          "town": "Wageningen",
+          "street": "Mansholtlaan",
+          "lat": 51.987152,
+          "lon": 5.669392,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 150,
+          "mutationDate": null,
           "concessionProvider": "GLD"
         },
         {
@@ -307260,7 +307428,7 @@
       "website": "http://www.overbetuwe.nl",
       "phone": "(0481) 36 23 00",
       "totalBusQuays": 129,
-      "inaccessibleCount": 75,
+      "inaccessibleCount": 78,
       "stops": [
         {
           "code": "NL:Q:61400160",
@@ -308005,6 +308173,48 @@
           "concessionProvider": "GLD"
         },
         {
+          "code": "NL:Q:61200320",
+          "name": "Park15 Oost",
+          "town": "Oosterhout",
+          "street": "Rietgraaf",
+          "lat": 51.891258,
+          "lon": 5.827945,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 59,
+          "mutationDate": null,
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:61200310",
+          "name": "Park15 Oost",
+          "town": "Oosterhout",
+          "street": "Rietgraaf",
+          "lat": 51.891425,
+          "lon": 5.827759,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 231,
+          "mutationDate": null,
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:61200340",
+          "name": "Park15 West",
+          "town": "Oosterhout",
+          "street": "Rietgraaf",
+          "lat": 51.888768,
+          "lon": 5.81525,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 75,
+          "mutationDate": null,
+          "concessionProvider": "GLD"
+        },
+        {
           "code": "NL:Q:61200290",
           "name": "Peperstraat",
           "town": "Oosterhout",
@@ -308321,7 +308531,7 @@
       "website": "http://www.nijmegen.nl",
       "phone": "14 024",
       "totalBusQuays": 402,
-      "inaccessibleCount": 102,
+      "inaccessibleCount": 104,
       "stops": [
         {
           "code": "NL:Q:61190100",
@@ -309510,6 +309720,34 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 240,
+          "mutationDate": null,
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:60009240",
+          "name": "Tijdelijke Halte",
+          "town": "Nijmegen",
+          "street": "'t Meertje",
+          "lat": 51.846996,
+          "lon": 5.875433,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 308,
+          "mutationDate": null,
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:60009230",
+          "name": "Tijdelijke Halte",
+          "town": "Nijmegen",
+          "street": "Ubbergseweg",
+          "lat": 51.847314,
+          "lon": 5.874581,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 128,
           "mutationDate": null,
           "concessionProvider": "GLD"
         },
@@ -322280,7 +322518,7 @@
       "website": "http://www.bergendal.nl/",
       "phone": "14 024",
       "totalBusQuays": 117,
-      "inaccessibleCount": 79,
+      "inaccessibleCount": 80,
       "stops": [
         {
           "code": "NL:Q:60196155",
@@ -322728,6 +322966,20 @@
           "visuallyAccessible": false,
           "compassDirection": 190,
           "mutationDate": "2019-02-07",
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:60219290",
+          "name": "Koningin Wilhelminaweg",
+          "town": "Groesbeek",
+          "street": "Koningin Wilhelminaweg",
+          "lat": 51.772295,
+          "lon": 5.951484,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 199,
+          "mutationDate": null,
           "concessionProvider": "GLD"
         },
         {
@@ -348646,7 +348898,7 @@
       "website": "http://www.arnhem.nl",
       "phone": null,
       "totalBusQuays": 439,
-      "inaccessibleCount": 192,
+      "inaccessibleCount": 193,
       "stops": [
         {
           "code": "NL:Q:40002550",
@@ -348716,6 +348968,20 @@
           "visuallyAccessible": false,
           "compassDirection": 237,
           "mutationDate": "2020-02-19",
+          "concessionProvider": "GLD"
+        },
+        {
+          "code": "NL:Q:40010030",
+          "name": "Batavierenweg",
+          "town": "Arnhem",
+          "street": "Batavierenweg",
+          "lat": 51.953076,
+          "lon": 5.867001,
+          "shelter": false,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 194,
+          "mutationDate": null,
           "concessionProvider": "GLD"
         },
         {
@@ -366935,20 +367201,6 @@
           "concessionProvider": "LMB"
         },
         {
-          "code": "NL:Q:66170320",
-          "name": "Honigmannstraat",
-          "town": "Landgraaf",
-          "street": "Honigmannstraat",
-          "lat": 50.881366,
-          "lon": 6.014807,
-          "shelter": true,
-          "wheelchairAccessible": false,
-          "visuallyAccessible": false,
-          "compassDirection": 224,
-          "mutationDate": "2017-12-01",
-          "concessionProvider": "LMB"
-        },
-        {
           "code": "NL:Q:66170310",
           "name": "Honigmannstraat",
           "town": "Landgraaf",
@@ -366959,6 +367211,20 @@
           "wheelchairAccessible": false,
           "visuallyAccessible": false,
           "compassDirection": 61,
+          "mutationDate": "2017-12-01",
+          "concessionProvider": "LMB"
+        },
+        {
+          "code": "NL:Q:66170320",
+          "name": "Honigmannstraat",
+          "town": "Landgraaf",
+          "street": "Honigmannstraat",
+          "lat": 50.881366,
+          "lon": 6.014807,
+          "shelter": true,
+          "wheelchairAccessible": false,
+          "visuallyAccessible": false,
+          "compassDirection": 224,
           "mutationDate": "2017-12-01",
           "concessionProvider": "LMB"
         },

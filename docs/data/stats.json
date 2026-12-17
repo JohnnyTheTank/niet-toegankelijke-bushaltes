@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-16T06:13:36.199Z",
+  "generated": "2026-12-17T06:13:35.490Z",
   "totals": {
-    "totalBusQuays": 42551,
-    "inaccessibleBusQuays": 28204,
+    "totalBusQuays": 42546,
+    "inaccessibleBusQuays": 28223,
     "inaccessiblePct": 66,
-    "wheelchairInaccessible": 20324,
+    "wheelchairInaccessible": 20343,
     "wheelchairPct": 48,
-    "visuallyInaccessible": 26563,
+    "visuallyInaccessible": 26582,
     "visualPct": 62
   },
   "worstGemeentes": [
@@ -137,23 +137,23 @@
       "code": "G0518",
       "name": "Gemeente Den Haag",
       "type": "gemeente",
-      "total": 701,
-      "inaccessible": 555,
+      "total": 702,
+      "inaccessible": 556,
       "pct": 79,
-      "wheelchair": 203,
-      "visual": 546,
-      "noShelter": 253
+      "wheelchair": 204,
+      "visual": 547,
+      "noShelter": 254
     },
     {
       "code": "G0363",
       "name": "Gemeente Amsterdam",
       "type": "gemeente",
-      "total": 1103,
+      "total": 1100,
       "inaccessible": 491,
       "pct": 45,
       "wheelchair": 378,
       "visual": 468,
-      "noShelter": 264
+      "noShelter": 260
     },
     {
       "code": "G0114",
@@ -252,11 +252,11 @@
       "name": "Gemeente Nijmegen",
       "type": "gemeente",
       "total": 402,
-      "inaccessible": 102,
-      "pct": 25,
-      "wheelchair": 64,
-      "visual": 71,
-      "noShelter": 62
+      "inaccessible": 104,
+      "pct": 26,
+      "wheelchair": 66,
+      "visual": 73,
+      "noShelter": 64
     },
     {
       "code": "G0855",
@@ -329,22 +329,22 @@
       "name": "Gemeente Arnhem",
       "type": "gemeente",
       "total": 439,
-      "inaccessible": 192,
+      "inaccessible": 193,
       "pct": 44,
-      "wheelchair": 94,
-      "visual": 146,
-      "noShelter": 87
+      "wheelchair": 95,
+      "visual": 147,
+      "noShelter": 88
     },
     {
       "code": "G0363",
       "name": "Gemeente Amsterdam",
       "type": "gemeente",
-      "total": 1103,
+      "total": 1100,
       "inaccessible": 491,
       "pct": 45,
       "wheelchair": 378,
       "visual": 468,
-      "noShelter": 264
+      "noShelter": 260
     },
     {
       "code": "G0080",
@@ -383,12 +383,12 @@
       "code": "G0518",
       "name": "Gemeente Den Haag",
       "type": "gemeente",
-      "total": 701,
-      "inaccessible": 555,
+      "total": 702,
+      "inaccessible": 556,
       "pct": 79,
-      "wheelchair": 203,
-      "visual": 546,
-      "noShelter": 253
+      "wheelchair": 204,
+      "visual": 547,
+      "noShelter": 254
     },
     {
       "code": "G0935",
@@ -474,11 +474,11 @@
       "name": "Provincie Gelderland",
       "type": "provincie",
       "total": 724,
-      "inaccessible": 534,
+      "inaccessible": 536,
       "pct": 74,
-      "wheelchair": 324,
-      "visual": 506,
-      "noShelter": 317
+      "wheelchair": 326,
+      "visual": 508,
+      "noShelter": 319
     },
     {
       "code": "P0029",
@@ -608,20 +608,20 @@
     {
       "type": "gemeente",
       "label": "Gemeente",
-      "total": 37311,
-      "inaccessible": 24288,
+      "total": 37306,
+      "inaccessible": 24305,
       "pct": 65,
-      "wheelchair": 17413,
-      "visual": 22850
+      "wheelchair": 17430,
+      "visual": 22867
     },
     {
       "type": "provincie",
       "label": "Provincie",
       "total": 4262,
-      "inaccessible": 3057,
+      "inaccessible": 3059,
       "pct": 72,
-      "wheelchair": 2128,
-      "visual": 2873
+      "wheelchair": 2130,
+      "visual": 2875
     },
     {
       "type": "waterschap",
